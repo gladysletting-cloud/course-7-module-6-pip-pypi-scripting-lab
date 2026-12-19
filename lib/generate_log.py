@@ -18,7 +18,4 @@ def generate_log(data):
 
     return filename
 
-if __name__ == "__main__":
-    generate_log(["User logged in", "User updated profile", "Report exported"])
-
     pass
